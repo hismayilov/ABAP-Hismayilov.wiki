@@ -1,3 +1,3 @@
 
-Local - Daxili, lokal
-Global - Ümumi, global
+* Local - Daxili, lokal
+* Global - Ümumi, global
